@@ -1,0 +1,6 @@
+# Source artwork — processed copies already live in public/ (regenerate with `npm run assets`)
+images
+hero section banners
+dist
+node_modules
+.DS_Store
